@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doctor Appointments</string>
+
+    <string name="col_date">Date</string>
+    <string name="col_time">Time</string>
+    <string name="col_place">Place</string>
+    <string name="col_patient">Patient</string>
+    <string name="col_instructions">Instructions</string>
+    <string name="col_doctor">Doctor</string>
+
+    <string name="hint_search">Search date, patient, doctor, place…</string>
+    <string name="hint_household_pin">Shared household PIN (min 4 chars)</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_upcoming">Upcoming</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_past">Past</string>
+
+    <string name="label_settings">Settings</string>
+    <string name="label_reminder_alerts">Reminder notifications</string>
+    <string name="reminder_24h">24 hours before</string>
+    <string name="reminder_2h">2 hours before</string>
+    <string name="reminder_30m">30 minutes before</string>
+    <string name="reminder_exact">At exact time</string>
+
+    <string name="sync_initializing">Starting local Wi-Fi sync…</string>
+    <string name="sync_dialog_note">Appointments sync directly between phones on the same Wi-Fi network using mDNS and an embedded peer server. No cloud account or Firebase is used.</string>
+    <string name="sync_enable_label">Enable auto-sync on same Wi-Fi</string>
+
+    <string name="action_pin_summary">Pin summary notification</string>
+    <string name="action_unpin_summary">Unpin summary notification</string>
+    <string name="action_sync_now">Sync Wi-Fi now</string>
+    <string name="action_sync_settings">Wi-Fi sync settings</string>
+    <string name="action_load_samples">Load sample appointments</string>
+    <string name="action_download_excel">Download Excel (.xlsx)</string>
+    <string name="action_share_files">Export &amp; share files</string>
+
+    <string name="empty_no_appointments">No appointments yet.
+Tap + to add one, or connect devices to the same Wi-Fi to auto-sync.</string>
+    <string name="empty_no_matches">No appointments match the current search or filter.</string>
+
+    <string name="channel_alerts_name">Appointment Reminders</string>
+    <string name="channel_alerts_desc">Alerts 24h, 2h, 30m, and at the exact appointment time</string>
+    <string name="channel_pinned_name">Pinned Summary</string>
+    <string name="channel_pinned_desc">Expandable ongoing summary of upcoming appointments</string>
+
+    <string name="cd_wifi_status">Wi-Fi sync status</string>
+    <string name="cd_table_view">6-column table view</string>
+    <string name="cd_card_view">Card view</string>
+    <string name="cd_empty_icon">Empty appointments icon</string>
+    <string name="cd_add_appointment">Add appointment</string>
+    <string name="cd_edit">Edit appointment</string>
+    <string name="cd_delete">Delete appointment</string>
+</resources>

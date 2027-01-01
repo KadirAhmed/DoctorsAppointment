@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_teal">#006A6A</color>
+    <color name="primary_teal_dark">#004D4D</color>
+    <color name="secondary_slate">#4A6363</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="surface_bg">#F3F7F7</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="table_zebra">#EDF4F4</color>
+    <color name="table_border">#CFDEDE</color>
+    <color name="card_stroke">#D4E2E2</color>
+
+    <color name="text_primary">#162626</color>
+    <color name="text_secondary">#546969</color>
+
+    <color name="sync_banner_bg">#E0EFEF</color>
+    <color name="sync_connected">#1E7E4B</color>
+    <color name="sync_searching">#B26A00</color>
+    <color name="sync_offline">#6B7280</color>
+    <color name="sync_disabled">#9E3A3A</color>
+
+    <color name="badge_today_bg">#D4EFE3</color>
+    <color name="badge_upcoming_bg">#DCEBFA</color>
+    <color name="badge_past_bg">#E6E8EB</color>
+    <color name="danger_red">#B3261E</color>
+</resources>
