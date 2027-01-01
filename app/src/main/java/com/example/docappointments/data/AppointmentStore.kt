@@ -163,25 +163,27 @@ class AppointmentStore(context: Context) {
             return buildList(arr.length()) {
                 for (i in 0 until arr.length()) {
                     val o = arr.getJSONObject(i)
-                    val id = o.optString("id", "").ifBlank { continue }
-                    add(
-                        DoctorAppointment(
-                            id = id,
-                            date = o.optString("date", ""),
-                            time = o.optString("time", ""),
-                            place = o.optString("place", ""),
-                            patient = o.optString("patient", ""),
-                            instructions = o.optString("instructions", ""),
-                            doctor = o.optString("doctor", ""),
-                            notify24h = o.optBoolean("notify24h", true),
-                            notify2h = o.optBoolean("notify2h", true),
-                            notify30m = o.optBoolean("notify30m", true),
-                            notifyExact = o.optBoolean("notifyExact", true),
-                            updatedAt = o.optLong("updatedAt", 0L),
-                            isDeleted = o.optBoolean("isDeleted", false),
-                            updatedByDeviceId = o.optString("updatedByDeviceId", "")
+                    val id = o.optString("id", "")
+                    if (id.isNotBlank()) {
+                        add(
+                            DoctorAppointment(
+                                id = id,
+                                date = o.optString("date", ""),
+                                time = o.optString("time", ""),
+                                place = o.optString("place", ""),
+                                patient = o.optString("patient", ""),
+                                instructions = o.optString("instructions", ""),
+                                doctor = o.optString("doctor", ""),
+                                notify24h = o.optBoolean("notify24h", true),
+                                notify2h = o.optBoolean("notify2h", true),
+                                notify30m = o.optBoolean("notify30m", true),
+                                notifyExact = o.optBoolean("notifyExact", true),
+                                updatedAt = o.optLong("updatedAt", 0L),
+                                isDeleted = o.optBoolean("isDeleted", false),
+                                updatedByDeviceId = o.optString("updatedByDeviceId", "")
+                            )
                         )
-                    )
+                    }
                 }
             }
         }
